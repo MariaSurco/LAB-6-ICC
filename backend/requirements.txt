@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+boto3
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+Pillow
