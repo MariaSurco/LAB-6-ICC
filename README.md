@@ -145,14 +145,3 @@ Se crean automáticamente al ejecutar `scripts/seed_admin.py` (o al iniciar el
 contenedor backend por primera vez). Se recomienda cambiar la contraseña después
 del primer despliegue.
 
-## 8. Capturas de evidencia recomendadas
-
-1. Login exitoso con las credenciales de administrador.
-2. Dashboard con las estadísticas de usuarios.
-3. Listado de usuarios con búsqueda y paginación funcionando.
-4. Creación de un usuario nuevo con foto de perfil subida a S3.
-5. Edición de un usuario existente (cambio de rol/estado).
-6. Eliminación de un usuario con el modal de confirmación.
-7. Consola AWS: tablas `users` y `admin_users` en DynamoDB con datos.
-8. Consola AWS: bucket S3 mostrando los objetos `profiles/<user_id>/...`.
-9. Consola AWS: IAM Role asociado a la instancia EC2 (sin Access Keys en el `.env`).
